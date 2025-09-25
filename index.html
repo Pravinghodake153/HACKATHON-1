@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Transitly — Hackathon Travel Template</title>
+  <meta name="description" content="Static HTML + CSS travel booking template for flights, trains and buses — hackathon-ready.">
+  <meta name="author" content="Your Name">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <h1>My Mirai Travels</h1>
+          <div class="muted" style="font-size:12px">Flights • Trains • Buses</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Explore</a>
+        <a href="#">Offers</a>
+        <a href="#">Support</a>
+        <a href="#">Sign in</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="main-hero">
+        <div class="hero-left">
+          <h2 id="main-hero">Find cheap travel tickets — fast</h2>
+          <p>Search flights, trains and buses. This is a static HTML + CSS prototype prepared for your hackathon submission.</p>
+
+          <div class="search-card" role="search" aria-label="Search bookings">
+
+            <!-- CSS-only tabs (radio inputs) -->
+            <div class="tabs" role="tablist" aria-label="Transport type">
+              <input type="radio" name="type" id="tab-flight" checked>
+              <label for="tab-flight" role="tab" aria-selected="true">✈️ Flights</label>
+
+              <input type="radio" name="type" id="tab-train">
+              <label for="tab-train" role="tab">🚆 Trains</label>
+
+              <input type="radio" name="type" id="tab-bus">
+              <label for="tab-bus" role="tab">🚌 Buses</label>
+            </div>
+
+            <!-- NOTE: forms are static. In a real product each would POST or use JS to fetch results. -->
+            <form class="search-form" action="#" method="get" autocomplete="off">
+
+              <div class="form-row">
+                <div>
+                  <label for="from" class="sr">From</label>
+                  <input id="from" name="from" type="text" placeholder="From (city or station)" required>
+                </div>
+                <div>
+                  <label for="to" class="sr">To</label>
+                  <input id="to" name="to" type="text" placeholder="To (city or station)" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div>
+                  <label for="depart" class="sr">Depart date</label>
+                  <input id="depart" name="depart" type="date" required>
+                </div>
+                <div>
+                  <label for="return" class="sr">Return date</label>
+                  <input id="return" name="return" type="date">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div>
+                  <label for="class" class="sr">Class</label>
+                  <select id="class" name="class" class="small">
+                    <option>Economy</option>
+                    <option>Premium Economy</option>
+                    <option>Business</option>
+                    <option>First</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="pax" class="sr">Passengers</label>
+                  <select id="pax" name="pax" class="small">
+                    <option>1 Passenger</option>
+                    <option>2 Passengers</option>
+                    <option>3 Passengers</option>
+                    <option>4+ Passengers</option>
+                  </select>
+                </div>
+              </div>
+
+              <div style="display:flex;gap:10px;align-items:center;margin-top:8px">
+                <button class="btn" type="submit">Search</button>
+                <div class="chip">Flexible dates</div>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+
+        <aside class="hero-right">
+          <!-- Visual / preview cards -->
+          <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-end">
+            <div class="card" style="width:360px;text-align:right;">
+              <div style="font-size:12px;color:var(--muted)">Recommended</div>
+              <h3>Weekend to Goa</h3>
+              <p class="muted">Roundtrip • 2 nights • Flights + hotel</p>
+              <div class="price">₹6,499</div>
+            </div>
+
+            <div class="card" style="width:360px;text-align:right;">
+              <div style="font-size:12px;color:var(--muted)">Top train</div>
+              <h3>Express AC 2A</h3>
+              <p class="muted">Delhi → Mumbai • Overnight</p>
+              <div class="price">₹1,499</div>
+            </div>
+
+          </div>
+        </aside>
+
+      </section>
+
+      <!-- Results / Featured -->
+      <section aria-labelledby="featured">
+        <h2 id="featured" style="margin:12px 0 6px">Featured deals</h2>
+        <p class="muted" style="margin:0 0 12px">Static sample results to show layout and information hierarchy.</p>
+
+        <div class="grid" role="list">
+          <article class="card" role="listitem" aria-label="Deal 1">
+            <div style="display:flex;gap:12px;align-items:center">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 7h20" stroke="#e6eef7" stroke-width="2" stroke-linecap="round"/></svg>
+              <div>
+                <div style="font-size:12px;color:var(--muted)">Flight • Non-stop</div>
+                <h3>BLR → DEL</h3>
+                <p class="muted">Morning, 2h 20m • Airline X</p>
+              </div>
+            </div>
+            <div class="price">₹3,199</div>
+          </article>
+
+          <article class="card" role="listitem" aria-label="Deal 2">
+            <div style="display:flex;gap:12px;align-items:center">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h18" stroke="#f0f6ff" stroke-width="2" stroke-linecap="round"/></svg>
+              <div>
+                <div style="font-size:12px;color:var(--muted)">Train • AC 2A</div>
+                <h3>Mumbai → Pune</h3>
+                <p class="muted">Evening, 3h • Express</p>
+              </div>
+            </div>
+            <div class="price">₹699</div>
+          </article>
+
+          <article class="card" role="listitem" aria-label="Deal 3">
+            <div style="display:flex;gap:12px;align-items:center">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16" stroke="#eef9f6" stroke-width="2" stroke-linecap="round"/></svg>
+              <div>
+                <div style="font-size:12px;color:var(--muted)">Bus • Volvo</div>
+                <h3>Bengaluru → Mysore</h3>
+                <p class="muted">Night, 3h 20m • A/C Sleeper</p>
+              </div>
+            </div>
+            <div class="price">₹299</div>
+          </article>
+
+        </div>
+
+      </section>
+
+      <footer>
+        <p>Made for Hackathon • Static HTML + CSS prototype — open the file in a browser to preview. © Transitly</p>
+      </footer>
+
+    </main>
+
+  </div>
+</body>
+</html>
